@@ -1,20 +1,20 @@
 {
-  "name": "console_agent",
-  "package": "console-agent",
-  "version": "1.0.0",
-  "title": "مكتبة console_agent — مكتبة console_agent للغة APL للغة APL",
-  "description": "مكتبة console_agent للغة APL. كلمات عربية للغة APL تلف حزمة console_agent.",
-  "entry": "console_agent_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "console-agent"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "console_agent"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-console_agent"
+ "name": "console_agent",
+ "package": "console-agent",
+ "version": "1.0.0",
+ "title": "مكتبة console_agent للغة APL",
+ "description": "مكتبة console_agent للغة APL. كلمات عربية للغة APL تلف حزمة console_agent.",
+ "entry": "console_agent_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "console-agent"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "console_agent"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-console_agent"
 }
